@@ -19,7 +19,7 @@ struct idt_ptr {
 } __attribute__((packed));
 
 void idt_init();
-extern void idt_flush();
+extern void idt_flush(struct idt_ptr *);
 
 void install_interrupts();
 

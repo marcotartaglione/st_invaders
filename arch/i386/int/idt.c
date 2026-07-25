@@ -77,7 +77,7 @@ void idt_init() {
     }
 
     /* Final load of the IDT register */
-    idt_flush((unsigned int)&idt_ptr);
+    idt_flush(&idt_ptr);
 }
 
 void install_interrupts() {
