@@ -1,7 +1,8 @@
-/.idea/
-/cmake-build-debug/
 *.swp
 *.swo
+
+.idea
+cmake-build-debug
 
 *.o
 *.bin
