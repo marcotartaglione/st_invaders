@@ -1,0 +1,5 @@
+default=0
+timeout=0
+
+title ST_INVADERS
+kernel /boot/kernel.elf

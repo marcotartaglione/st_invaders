@@ -1,0 +1,12 @@
+/.idea/
+/cmake-build-debug/
+*.swp
+*.swo
+
+*.o
+*.bin
+/kernel.elf
+/os.iso
+/qemu.log
+
+/iso/
